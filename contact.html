@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <title>Contact - QiNova</title>
+  <link rel='stylesheet' href='assets/style.css'>
+</head>
+<body>
+  <div class='container'>
+    <header>
+      <div class='brand'>
+        <div class='logo'><img src='assets/logo.png' alt='QiNova' style='width:44px;height:44px;border-radius:8px;object-fit:contain'></div>
+        <div>
+          <div style='font-weight:800'>QiNova</div>
+          <div class='small'>Powering devices, protecting the planet.</div>
+        </div>
+      </div>
+      <nav>
+        <a href='index.html'>Home</a>
+        <a href='about.html'>About</a>
+        <a href='product.html'>Product</a>
+        <a href='prototype.html'>Prototype</a>
+        <a href='team.html'>Team</a>
+        <a href='pricing.html'>Pricing</a>
+        <a href='contact.html'>Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+  <h2>Contact</h2>
+  <div class="two-col">
+    <div class="card">
+      <h4>Get in touch</h4>
+      <p class="small">For demos, partnerships, wholesale pricing or press — reach out.</p>
+      <div style="margin-top:10px">
+        <div class="small">Email: <a href="mailto:Sureshnaidu995913@gmail.com">Sureshnaidu995913@gmail.com</a></div>
+        <div class="small">Phone: +91 9966742552</div>
+        <div class="small">Address: Universal College of Engineering & Tech, Dokiparru, Guntur, A.P</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <form id="contactForm">
+        <label class="small">Name</label>
+        <input id="name" placeholder="Your name" />
+        <label class="small" style="margin-top:8px">Email</label>
+        <input id="email" placeholder="you@example.com" />
+        <label class="small" style="margin-top:8px">Message</label>
+        <textarea id="message" rows="4" placeholder="How can we help?"></textarea>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button type="button" onclick="submitForm()" class="btn">Send Message</button>
+        </div>
+        <div id="status" class="small" style="margin-top:10px;color:var(--muted)"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<script>
+function submitForm(){
+  var s = document.getElementById('status');
+  var n = document.getElementById('name').value.trim();
+  var e = document.getElementById('email').value.trim();
+  var m = document.getElementById('message').value.trim();
+  if(!n||!e||!m){ s.textContent = 'Please complete all fields.'; return; }
+  s.textContent = 'Thanks — your message was recorded (demo site). We will contact you shortly.';
+}
+</script>
+    </main>
+
+    <footer>
+      <div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap'>
+        <div>© <span id='year'></span> QiNova — Charge Smart. Live Green.</div>
+        <div style='font-size:13px;color:var(--muted)'>Privacy · Terms · Sustainability</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

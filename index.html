@@ -1,0 +1,97 @@
+﻿<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <title>Home - QiNova</title>
+  <link rel='stylesheet' href='assets/style.css'>
+</head>
+<body>
+  <div class='container'>
+    <header>
+      <div class='brand'>
+        <div class='logo'><img src='assets/logo.png' alt='QiNova' style='width:44px;height:44px;border-radius:8px;object-fit:contain'></div>
+        <div>
+          <div style='font-weight:800'>QiNova</div>
+          <div class='small'>Powering devices, protecting the planet.</div>
+        </div>
+      </div>
+      <nav>
+        <a href='index.html'>Home</a>
+        <a href='about.html'>About</a>
+        <a href='product.html'>Product</a>
+        <a href='prototype.html'>Prototype</a>
+        <a href='team.html'>Team</a>
+        <a href='pricing.html'>Pricing</a>
+        <a href='contact.html'>Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+  <div class="hero-left">
+    <span class="kicker">Eco • Wireless • Multi-device</span>
+    <h1>Powering the future, wirelessly.</h1>
+    <p class="lead">QiNova builds eco-friendly multi-device wireless charging hubs that eliminate cable clutter, reduce e-waste, and fit perfectly into homes, cafés and workplaces.</p>
+    <div class="cta">
+      <a href="pricing.html" class="btn">Pre-order Now</a>
+      <a href="product.html" class="btn secondary">Learn More</a>
+    </div>
+    <div style="display:flex;gap:12px;margin-top:18px;color:var(--muted);font-size:13px">
+      <div>✓ Universal compatibility</div>
+      <div>✓ Sustainable materials</div>
+      <div>✓ Designed for public spaces</div>
+    </div>
+  </div>
+
+  <aside>
+    <div class="product-card">
+      <div style="text-align:center">
+        <div style="height:160px;display:flex;align-items:center;justify-content:center;">
+          <!-- Decorative SVG product -->
+          <svg width="220" height="110" viewBox="0 0 220 110" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#00d1ff"/><stop offset="1" stop-color="#6be281"/></linearGradient></defs>
+            <rect x="10" y="20" rx="16" ry="16" width="200" height="70" fill="url(#g1)"/>
+            <circle cx="70" cy="55" r="10" fill="#fff" opacity="0.95"/>
+            <circle cx="110" cy="55" r="6" fill="#fff" opacity="0.95"/>
+          </svg>
+        </div>
+        <h3 style="margin:8px 0 2px;text-align:center">QiNova Wireless Pad</h3>
+        <div class="small" style="text-align:center;color:var(--muted)">Eco-friendly multi-device charging</div>
+      </div>
+
+      <div class="specs">
+        <div class="spec">3+ Devices</div>
+        <div class="spec">Qi Certified</div>
+        <div class="spec">₹3,000</div>
+      </div>
+
+      <div style="margin-top:12px;display:flex;gap:10px">
+        <a href="pricing.html" class="btn" style="flex:1;text-align:center">Pre-order</a>
+        <a href="contact.html" class="btn secondary" style="flex:1;text-align:center">Contact Sales</a>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<section id="about" style="margin-top:18px">
+  <div class="card">
+    <h2>About QiNova</h2>
+    <p class="small">QiNova is redefining the way we charge. By combining smart wireless technology with sustainable design, QiNova reduces cable clutter and helps minimize global e-waste — one charge at a time.</p>
+  </div>
+</section>
+    </main>
+
+    <footer>
+      <div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap'>
+        <div>© <span id='year'></span> QiNova — Charge Smart. Live Green.</div>
+        <div style='font-size:13px;color:var(--muted)'>Privacy · Terms · Sustainability</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

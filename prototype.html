@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <title>Prototype - QiNova</title>
+  <link rel='stylesheet' href='assets/style.css'>
+</head>
+<body>
+  <div class='container'>
+    <header>
+      <div class='brand'>
+        <div class='logo'><img src='assets/logo.png' alt='QiNova' style='width:44px;height:44px;border-radius:8px;object-fit:contain'></div>
+        <div>
+          <div style='font-weight:800'>QiNova</div>
+          <div class='small'>Powering devices, protecting the planet.</div>
+        </div>
+      </div>
+      <nav>
+        <a href='index.html'>Home</a>
+        <a href='about.html'>About</a>
+        <a href='product.html'>Product</a>
+        <a href='prototype.html'>Prototype</a>
+        <a href='team.html'>Team</a>
+        <a href='pricing.html'>Pricing</a>
+        <a href='contact.html'>Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+  <h2>Prototype & Validation</h2>
+  <div class="card">
+    <p class="small">We built a 3D-printed prototype with core wireless coils and validated it with early users. Feedback: convenience appreciated; speed and multi-device simultaneous charging are top priorities for iteration.</p>
+    <h4 style="margin-top:10px">Next steps</h4>
+    <ul class="small">
+      <li>Improve fast-charge performance</li>
+      <li>Lab safety & efficiency certifications</li>
+      <li>Pilot deployments in 10 cafes/workspaces</li>
+    </ul>
+  </div>
+</section>
+    </main>
+
+    <footer>
+      <div style='display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap'>
+        <div>© <span id='year'></span> QiNova — Charge Smart. Live Green.</div>
+        <div style='font-size:13px;color:var(--muted)'>Privacy · Terms · Sustainability</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
